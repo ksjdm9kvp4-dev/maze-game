@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — a maze of light and oil</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a0e1a;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #stage {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(1100px 620px at 38% 42%, #1b2748 0%, #0a0e1a 62%),
+      #0a0e1a;
+  }
+  canvas {
+    display: block;
+    box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,196,96,.14);
+    border-radius: 10px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
